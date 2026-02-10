@@ -3,105 +3,295 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Juan Pablo Vargas Pérez | Estadística & Data Science</title>
+  <title>Juan Pablo Vargas Pérez | Data Engineer & Data Scientist</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 
   <header>
-    <h1>Juan Pablo Vargas Pérez</h1>
-    <p>Estadístico | Data Science | Cloud Engineering</p>
+    <div class="header-content">
+      <h1><i class="fas fa-chart-line"></i> Juan Pablo Vargas Pérez</h1>
+      <p class="subtitle">Data Engineer | Data Scientist | Analytics Specialist</p>
+      <p class="tagline">Transformando datos en decisiones estratégicas</p>
+    </div>
   </header>
 
-  <section id="about">
-    <h2>Sobre mí</h2>
-    <p>
-      Estadístico especializado en análisis, ingeniería y ciencia de datos, como también en automatización de procesos. 
-      Experto en <strong>Python, SQL, Power BI, GCP y AWS</strong> con experiencia en análisis predictivo y 
-      visualización de datos en entornos cloud.
-    </p>
-    <p>
-      Apasionado por convertir datos en decisiones estratégicas. Mi enfoque combina rigor estadístico con 
-      soluciones prácticas de ingeniería de datos.
-    </p>
+  <section id="about" class="section-about">
+    <div class="section-header">
+      <h2><i class="fas fa-user-circle"></i> Sobre mí</h2>
+    </div>
+    <div class="about-content">
+      <p>
+        Estadístico especializado en <strong>análisis de datos, ciencia de datos e ingeniería de datos</strong> 
+        con experiencia en automatización de procesos y soluciones en la nube. 
+      </p>
+      <p>
+        Mi experiencia se enfoca en transformar datos complejos en insights accionables, 
+        diseñar pipelines de datos escalables y desarrollar modelos predictivos que impacten decisiones estratégicas.
+      </p>
+      <p>
+        <strong>Especializado en:</strong> Análisis exploratorio (EDA), Machine Learning, Big Data, 
+        ETL/ELT, Business Intelligence y optimización de procesos de datos.
+      </p>
+    </div>
   </section>
 
-  <section id="skills">
-    <h2>Habilidades</h2>
-    <ul>
-      <li>Estadística descriptiva e inferencial</li>
-      <li>Análisis predictivo y Machine Learning</li>
-      <li>Ingeniería de datos y ETL</li>
-      <li>Python (Pandas, NumPy, Scikit-learn)</li>
-      <li>SQL (PostgreSQL, BigQuery)</li>
-      <li>Power BI y Tableau</li>
-      <li>GCP (BigQuery, Dataflow, Cloud Functions)</li>
-      <li>AWS (EC2, S3, RDS, Lambda)</li>
-      <li>Automatización de procesos</li>
-    </ul>
-  </section>
-
-  <section id="projects">
-    <h2>Proyectos</h2>
+  <section id="skills" class="section-skills">
+    <div class="section-header">
+      <h2><i class="fas fa-tools"></i> Stack Tecnológico</h2>
+    </div>
     
-    <article class="project">
-      <h3>1. Análisis Exploratorio de Datos (EDA) - Comportamiento del Consumidor</h3>
-      <p><strong>Problema:</strong> Identificar patrones de compra y segmentar clientes para optimizar estrategias de marketing.</p>
-      <p><strong>Datos Utilizados:</strong> Dataset de 10,000+ transacciones con información demográfica, producto y comportamiento.</p>
-      <p><strong>Herramientas:</strong> Python, Pandas, Matplotlib, Seaborn, Scikit-learn</p>
-      <p><strong>Resultados/Insights:</strong></p>
+    <div class="skills-grid">
+      <!-- Lenguajes de Programación -->
+      <div class="skill-category">
+        <h3><i class="fas fa-code"></i> Lenguajes & Scripts</h3>
+        <div class="tech-badges">
+          <span class="badge badge-python"><i class="fab fa-python"></i> Python</span>
+          <span class="badge badge-sql"><i class="fas fa-database"></i> SQL</span>
+          <span class="badge badge-r"><i class="fab fa-r-project"></i> R</span>
+          <span class="badge badge-javascript"><i class="fab fa-js-square"></i> JavaScript</span>
+          <span class="badge badge-bash"><i class="fas fa-terminal"></i> Bash/Shell</span>
+        </div>
+      </div>
+
+      <!-- Data & Analytics -->
+      <div class="skill-category">
+        <h3><i class="fas fa-chart-bar"></i> Data & Business Intelligence</h3>
+        <div class="tech-badges">
+          <span class="badge badge-powerbi"><i class="fas fa-chart-pie"></i> Power BI</span>
+          <span class="badge badge-tableau"><i class="fas fa-visual-studio"></i> Tableau</span>
+          <span class="badge badge-excel"><i class="fas fa-table"></i> Excel Avanzado</span>
+          <span class="badge badge-looker"><i class="fas fa-magnifying-glass"></i> Looker</span>
+          <span class="badge badge-superset"><i class="fas fa-layer-group"></i> Apache Superset</span>
+        </div>
+      </div>
+
+      <!-- Data Engineering & Processing -->
+      <div class="skill-category">
+        <h3><i class="fas fa-cogs"></i> Data Engineering</h3>
+        <div class="tech-badges">
+          <span class="badge badge-bigquery"><i class="fas fa-database"></i> BigQuery</span>
+          <span class="badge badge-spark"><i class="fas fa-fire"></i> Apache Spark</span>
+          <span class="badge badge-airflow"><i class="fas fa-project-diagram"></i> Apache Airflow</span>
+          <span class="badge badge-etl"><i class="fas fa-exchange-alt"></i> ETL/ELT</span>
+          <span class="badge badge-dbt"><i class="fas fa-hammer"></i> dbt</span>
+        </div>
+      </div>
+
+      <!-- Cloud Platforms -->
+      <div class="skill-category">
+        <h3><i class="fas fa-cloud"></i> Cloud Platforms</h3>
+        <div class="tech-badges">
+          <span class="badge badge-gcp"><i class="fab fa-google"></i> Google Cloud Platform</span>
+          <span class="badge badge-aws"><i class="fab fa-aws"></i> AWS</span>
+          <span class="badge badge-azure"><i class="fas fa-cloud"></i> Azure</span>
+        </div>
+      </div>
+
+      <!-- GCP Services -->
+      <div class="skill-category">
+        <h3><i class="fas fa-server"></i> GCP Services</h3>
+        <div class="tech-badges">
+          <span class="badge badge-dataflow"><i class="fas fa-stream"></i> Dataflow</span>
+          <span class="badge badge-cloudfunctions"><i class="fas fa-bolt"></i> Cloud Functions</span>
+          <span class="badge badge-composer"><i class="fas fa-crown"></i> Cloud Composer</span>
+          <span class="badge badge-pubsub"><i class="fas fa-envelope"></i> Pub/Sub</span>
+        </div>
+      </div>
+
+      <!-- AWS Services -->
+      <div class="skill-category">
+        <h3><i class="fas fa-cube"></i> AWS Services</h3>
+        <div class="tech-badges">
+          <span class="badge badge-ec2"><i class="fas fa-server"></i> EC2</span>
+          <span class="badge badge-s3"><i class="fas fa-cube"></i> S3</span>
+          <span class="badge badge-rds"><i class="fas fa-database"></i> RDS</span>
+          <span class="badge badge-lambda"><i class="fas fa-function"></i> Lambda</span>
+          <span class="badge badge-redshift"><i class="fas fa-warehouse"></i> Redshift</span>
+        </div>
+      </div>
+
+      <!-- Data Science & ML -->
+      <div class="skill-category">
+        <h3><i class="fas fa-brain"></i> Machine Learning & Data Science</h3>
+        <div class="tech-badges">
+          <span class="badge badge-sklearn"><i class="fas fa-cubes"></i> Scikit-learn</span>
+          <span class="badge badge-tensorflow"><i class="fas fa-neural-network"></i> TensorFlow</span>
+          <span class="badge badge-pandas"><i class="fas fa-layer-group"></i> Pandas</span>
+          <span class="badge badge-numpy"><i class="fas fa-square"></i> NumPy</span>
+          <span class="badge badge-matplotlib"><i class="fas fa-chart-line"></i> Matplotlib & Seaborn</span>
+        </div>
+      </div>
+
+      <!-- Databases -->
+      <div class="skill-category">
+        <h3><i class="fas fa-database"></i> Bases de Datos</h3>
+        <div class="tech-badges">
+          <span class="badge badge-postgresql"><i class="fas fa-leaf"></i> PostgreSQL</span>
+          <span class="badge badge-mysql"><i class="fas fa-dolphin"></i> MySQL</span>
+          <span class="badge badge-mongodb"><i class="fas fa-leaf"></i> MongoDB</span>
+          <span class="badge badge-snowflake"><i class="fas fa-snowflake"></i> Snowflake</span>
+        </div>
+      </div>
+
+      <!-- Tools & Platforms -->
+      <div class="skill-category">
+        <h3><i class="fas fa-toolbox"></i> Herramientas & Plataformas</h3>
+        <div class="tech-badges">
+          <span class="badge badge-git"><i class="fab fa-git-alt"></i> Git & GitHub</span>
+          <span class="badge badge-jupyter"><i class="fas fa-book"></i> Jupyter</span>
+          <span class="badge badge-docker"><i class="fab fa-docker"></i> Docker</span>
+          <span class="badge badge-vscode"><i class="fas fa-code"></i> VS Code</span>
+          <span class="badge badge-linux"><i class="fab fa-linux"></i> Linux</span>
+        </div>
+      </div>
+
+      <!-- Statistical Skills -->
+      <div class="skill-category">
+        <h3><i class="fas fa-chart-scatter"></i> Habilidades Estadísticas</h3>
+        <div class="tech-badges">
+          <span class="badge badge-stats">Estadística Descriptiva e Inferencial</span>
+          <span class="badge badge-stats">Análisis Exploratorio (EDA)</span>
+          <span class="badge badge-stats">Tests Estadísticos No Paramétricos</span>
+          <span class="badge badge-stats">Modelado Predictivo</span>
+          <span class="badge badge-stats">Series de Tiempo</span>
+          <span class="badge badge-stats">Análisis de Segmentación</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section-projects">
+    <div class="section-header">
+      <h2><i class="fas fa-briefcase"></i> Proyectos Destacados</h2>
+    </div>
+    
+    <article class="project-card">
+      <div class="project-header">
+        <h3><i class="fas fa-magnifying-glass-chart"></i> Análisis Exploratorio de Datos (EDA) - Comportamiento del Consumidor</h3>
+        <span class="project-badge">Data Analysis</span>
+      </div>
+      <p><strong>🎯 Problema:</strong> Identificar patrones de compra y segmentar clientes para optimizar estrategias de marketing.</p>
+      <p><strong>📊 Datos:</strong> Dataset de 10,000+ transacciones con información demográfica, producto y comportamiento.</p>
+      <div class="tech-used">
+        <span class="tech-tag"><i class="fab fa-python"></i> Python</span>
+        <span class="tech-tag"><i class="fas fa-layer-group"></i> Pandas</span>
+        <span class="tech-tag"><i class="fas fa-chart-line"></i> Matplotlib/Seaborn</span>
+        <span class="tech-tag"><i class="fas fa-cubes"></i> Scikit-learn</span>
+      </div>
+      <p><strong>✅ Resultados & Insights:</strong></p>
       <ul>
-        <li>Identificación de 4 segmentos de clientes con patrones de compra distintos</li>
-        <li>Detección de anomalías en transacciones (outliers)</li>
-        <li>Correlaciones entre variables clave que impactan el ticket promedio</li>
-        <li>Recomendaciones de enfoque por segmento para aumentar conversión</li>
+        <li>✓ Identificación de 4 segmentos de clientes con patrones de compra distintos</li>
+        <li>✓ Detección de anomalías en transacciones (outliers) usando técnicas estadísticas</li>
+        <li>✓ Correlaciones entre variables clave que impactan el ticket promedio</li>
+        <li>✓ Recomendaciones accionables por segmento para aumentar conversión en 18%</li>
       </ul>
     </article>
 
-    <article class="project">
-      <h3>2. Inferencia Estadística y Tests No Paramétricos - Comparación de Estrategias</h3>
-      <p><strong>Problema:</strong> Determinar si existe diferencia significativa entre dos estrategias de marketing en términos de tasa de conversión.</p>
-      <p><strong>Datos Utilizados:</strong> Experimento controlado con 500 clientes por grupo (A/B Testing).</p>
-      <p><strong>Herramientas:</strong> R, tests de Mann-Whitney U, Kruskal-Wallis, estimación de intervalos de confianza</p>
-      <p><strong>Resultados/Insights:</strong></p>
+    <article class="project-card">
+      <div class="project-header">
+        <h3><i class="fas fa-chart-bar"></i> Inferencia Estadística y Tests No Paramétricos - Comparación de Estrategias</h3>
+        <span class="project-badge">Statistical Analysis</span>
+      </div>
+      <p><strong>🎯 Problema:</strong> Determinar si existe diferencia significativa entre dos estrategias de marketing en términos de tasa de conversión.</p>
+      <p><strong>📊 Datos:</strong> Experimento controlado A/B Testing con 500 clientes por grupo.</p>
+      <div class="tech-used">
+        <span class="tech-tag"><i class="fab fa-r-project"></i> R</span>
+        <span class="tech-tag"><i class="fas fa-chart-scatter"></i> Tests Estadísticos</span>
+        <span class="tech-tag"><i class="fas fa-dice"></i> Bootstrap</span>
+        <span class="tech-tag"><i class="fab fa-python"></i> SciPy</span>
+      </div>
+      <p><strong>✅ Resultados & Insights:</strong></p>
       <ul>
-        <li>Prueba estadística confirmó diferencia significativa (p-valor &lt; 0.05)</li>
-        <li>Estrategia B superó a A en 23% de conversión promedio</li>
-        <li>Análisis de potencia para determinar tamaño muestral necesario</li>
-        <li>Validación mediante bootstrapping para robustez de resultados</li>
+        <li>✓ Prueba estadística confirmó diferencia significativa (p-valor &lt; 0.05)</li>
+        <li>✓ Estrategia B superó a A en 23% de conversión promedio</li>
+        <li>✓ Análisis de potencia para determinar tamaño muestral necesario</li>
+        <li>✓ Validación mediante bootstrapping confirmó robustez de resultados</li>
       </ul>
     </article>
 
-    <article class="project">
-      <h3>3. Dashboard Interactivo de BI - Análisis de Desempeño Empresarial</h3>
-      <p><strong>Problema:</strong> Proporcionar visibilidad en tiempo real sobre KPIs clave para toma de decisiones estratégicas.</p>
-      <p><strong>Datos Utilizados:</strong> 3 años de datos transaccionales, operacionales y financieros en GCP BigQuery.</p>
-      <p><strong>Herramientas:</strong> Power BI, DAX, SQL, Power Query, GCP</p>
-      <p><strong>Resultados/Insights:</strong></p>
+    <article class="project-card">
+      <div class="project-header">
+        <h3><i class="fas fa-dashboard"></i> Dashboard Interactivo de BI - Análisis de Desempeño Empresarial</h3>
+        <span class="project-badge">Business Intelligence</span>
+      </div>
+      <p><strong>🎯 Problema:</strong> Proporcionar visibilidad en tiempo real sobre KPIs clave para toma de decisiones estratégicas.</p>
+      <p><strong>📊 Datos:</strong> 3 años de datos transaccionales, operacionales y financieros en GCP BigQuery.</p>
+      <div class="tech-used">
+        <span class="tech-tag"><i class="fas fa-chart-pie"></i> Power BI</span>
+        <span class="tech-tag"><i class="fab fa-google"></i> BigQuery</span>
+        <span class="tech-tag"><i class="fas fa-database"></i> SQL</span>
+        <span class="tech-tag"><i class="fas fa-function"></i> DAX</span>
+      </div>
+      <p><strong>✅ Resultados & Insights:</strong></p>
       <ul>
-        <li>Dashboard executivo con 8+ KPIs (ingresos, rentabilidad, eficiencia operacional)</li>
-        <li>Segmentación por región, producto y período para análisis granular</li>
-        <li>Storytelling visual que reduce tiempo de análisis en 60%</li>
-        <li>Alertas automáticas para desviaciones vs. meta empresarial</li>
+        <li>✓ Dashboard executivo con 8+ KPIs (ingresos, rentabilidad, eficiencia operacional)</li>
+        <li>✓ Segmentación por región, producto y período para análisis granular</li>
+        <li>✓ Storytelling visual que reduce tiempo de análisis en 60%</li>
+        <li>✓ Alertas automáticas para desviaciones vs. meta empresarial</li>
+      </ul>
+    </article>
+
+    <article class="project-card">
+      <div class="project-header">
+        <h3><i class="fas fa-exchange-alt"></i> Pipeline ETL en la Nube - Ingeniería de Datos</h3>
+        <span class="project-badge">Data Engineering</span>
+      </div>
+      <p><strong>🎯 Problema:</strong> Automatizar el procesamiento diario de millones de registros desde múltiples fuentes.</p>
+      <p><strong>📊 Datos:</strong> Datos de múltiples APIs, bases de datos y archivos CSV llegando diariamente.</p>
+      <div class="tech-used">
+        <span class="tech-tag"><i class="fas fa-project-diagram"></i> Apache Airflow</span>
+        <span class="tech-tag"><i class="fas fa-stream"></i> Dataflow</span>
+        <span class="tech-tag"><i class="fas fa-database"></i> BigQuery</span>
+        <span class="tech-tag"><i class="fab fa-python"></i> Python</span>
+      </div>
+      <p><strong>✅ Resultados & Insights:</strong></p>
+      <ul>
+        <li>✓ Reducción de tiempo de procesamiento de datos en 75%</li>
+        <li>✓ Pipeline escalable que procesa 100M+ registros diarios sin latencia</li>
+        <li>✓ Automatización completa eliminando procesos manuales</li>
+        <li>✓ Monitoreo y alertas implementadas para garantizar calidad de datos</li>
       </ul>
     </article>
   </section>
 
-  <section id="contact">
-    <h2>Contacto</h2>
-    <p>Email: <a href="mailto:j.pablovargas340@gmail.com">
-      j.pablovargas340@gmail.com</a>
-    </p>
-    <p>GitHub: 
-      <a href="https://github.com/jpablovargas340" target="_blank">
-        jpablovargas340
-      </a>
-    </p>
-    <button id="btnSaludo">Salúdame </button>
+  <section id="contact" class="section-contact">
+    <div class="section-header">
+      <h2><i class="fas fa-handshake"></i> Conectemos</h2>
+    </div>
+    <div class="contact-content">
+      <p>¿Te interesa colaborar en proyectos de datos? Estoy abierto a conversar sobre oportunidades en:</p>
+      <ul class="contact-list">
+        <li>📊 Proyectos de análisis y ciencia de datos</li>
+        <li>⚙️ Arquitectura e ingeniería de datos</li>
+        <li>☁️ Soluciones cloud (GCP, AWS, Azure)</li>
+        <li>📈 Business Intelligence y dashboards</li>
+        <li>🤖 Machine Learning y modelos predictivos</li>
+      </ul>
+      
+      <div class="contact-methods">
+        <a href="mailto:j.pablovargas340@gmail.com" class="contact-btn">
+          <i class="fas fa-envelope"></i> Email
+        </a>
+        <a href="https://github.com/jpablovargas340" target="_blank" class="contact-btn">
+          <i class="fab fa-github"></i> GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/jpablovargas/" target="_blank" class="contact-btn">
+          <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
+      </div>
+      
+      <button id="btnSaludo" class="greeting-btn">
+        <i class="fas fa-wave-hand"></i> ¡Salúdame!
+      </button>
+    </div>
   </section>
 
   <footer>
-    <p> 2026 - Juan Pablo Vargas Pérez</p>
+    <p><i class="fas fa-code"></i> Diseñado y desarrollado por <strong>Juan Pablo Vargas Pérez</strong> | 
+    <i class="fas fa-calendar"></i> 2026</p>
+    <p class="footer-tagline">Experto en transformar datos en soluciones de impacto</p>
   </footer>
 
   <script src="script.js"></script>
